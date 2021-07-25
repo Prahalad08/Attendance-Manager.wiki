@@ -1,1 +1,1 @@
-Welcome to the Attendance-Manager wiki!
+Welcome to the Attendance-Manager wiki!!
